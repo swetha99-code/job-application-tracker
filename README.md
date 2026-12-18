@@ -193,6 +193,20 @@ Code0 was used as an AI-assisted development and code-analysis tool to review th
 - Sensitive configuration files are excluded using `.gitignore`.
 - MongoDB connection credentials should not be committed to the repository.
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Recent Applications
+![Recent Applications](screenshots/recent-applications.png)
+
+### Add Application
+![Add Application](screenshots/add-application.png)
+
+### Edit Application
+![Edit Application](screenshots/edit-application.png)
+
 ## Future Enhancements
 
 - User authentication and authorization.
